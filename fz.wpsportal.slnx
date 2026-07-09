@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="fz.wpsportal.db/fz.wpsportal.db.sqlproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
