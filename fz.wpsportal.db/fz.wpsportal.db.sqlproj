@@ -80,15 +80,21 @@
 	<ItemGroup>
 		<None Include="scripts\data\seeddata.sql" />
 		<None Include="scripts\data\lookups\Emirates.sql" />
+		<None Include="scripts\data\lookups\Users.sql" />
 	</ItemGroup>
 	<ItemGroup>
 		<Build Include="table types\dbo\DataList.sql" />
+		<Build Include="table types\dbo\MohreEmployeeImportType.sql" />
 		<Build Include="tables\dbo\employee.sql" />
 		<Build Include="tables\dbo\Emirates.sql" />
-		<None Include="scripts\data\lookups\Emirates.sql" />
+		<Build Include="tables\dbo\Users.sql" />
 		<Build Include="stored procedure\dbo\usp_EmployeeCreate.sql" />
 		<Build Include="stored procedure\dbo\usp_Employee_GetAll.sql" />
 		<Build Include="stored procedure\dbo\usp_Employee_GetByEmployerId.sql" />
 		<Build Include="stored procedure\dbo\usp_Employee_GetById.sql" />
+		<Build Include="stored procedure\dbo\usp_Employee_MohreBulkUpsert.sql" />
+		<Build Include="stored procedure\dbo\usp_User_Create.sql" />
+		<Build Include="stored procedure\dbo\usp_User_GetByUsername.sql" />
+		<Build Include="stored procedure\dbo\usp_User_UpdateLastLogin.sql" />
 	</ItemGroup>
 </Project>
